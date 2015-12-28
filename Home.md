@@ -2,6 +2,10 @@ Welcome to the client-script-library wiki!
 
 ![My Unicorn](https://github.com/unicorn.png).
 
+/play bell
+
+:saxophone: :movie_camera:
+
 ## Install
 
 ```sh
